@@ -1,7 +1,7 @@
 {
   "agentstategraph": "v1.11.0",
   "ctxone": "v1.5.0",
-  "agentstatedeveloper": "v1.5.0",
+  "agentstatedeveloper": "v1.5.1",
   "threadweaver": "v0.4.0",
   "agentstaterouter": "v0.1.0-alpha"
 }
